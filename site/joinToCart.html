@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/joinToCart.css">
+</head>
+<body>
+
+<header>
+
+    <div class="top-bar">
+        <span>appleyxepl@mail.ru</span>
+
+        <div class="socials">
+            <a href="#">twitter</a>
+            <a href="#">facebook</a>
+        </div>
+    </div>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <img src="img/logo.png" alt="">
+            <span><a href="index.html">СТРОИТЕЛЬНЫЙ ЭЛЕМЕНТ</a></span>
+        </div>
+
+        <ul>
+            <li><a href="catalog.html">Каталог товаров</a></li>
+            <li><a href="about.html">О компании</a></li>
+            <li><a href="cart.html">Корзина</a></li>
+            <li><a href="blog.html">Блог</a></li>
+            <li><a href="#" id="loginBtn1">Вход</a></li>
+        </ul>
+
+    </nav>
+
+</header>
+
+<main class="cart-page">
+
+    <h1>Корзина</h1>
+
+    <div class="cart-product">
+
+        <img src="img/oboi.jpg" alt="">
+
+        <div class="cart-info">
+
+            <h2>
+                Сетка фасадная стеклотканевая
+                1,0х50м 165г/кв.м 2000H Zolomax-1488
+            </h2>
+
+            <div class="cart-bottom">
+
+                <div class="total-price">
+                    Итого: <span>3 467 ₽</span>
+                </div>
+
+                <button class="checkout-btn"> <a href="orderYES.html">
+                    Перейти к оформлению
+                    </a>
+                </button>
+
+                <div class="delivery">
+                    Доставим:
+                    <span>сегодня</span>
+                    от 200 ₽
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <section class="recommendations">
+
+        <h2>Ваши персональные рекомендации</h2>
+
+        <div class="products-grid">
+
+            <div class="product-card">
+                <img src="img/oboi.jpg" alt="">
+                <div class="product-info">
+                    <div class="product-code">Код:435687</div>
+                    <div class="product-name">
+                        Обои под покраску виниловые
+                    </div>
+                    <div class="price">2266 ₽</div>
+                    <button>Добавить в корзину</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="img/oboi.jpg" alt="">
+                <div class="product-info">
+                    <div class="product-code">Код:435687</div>
+                    <div class="product-name">
+                        Стол письменный
+                    </div>
+                    <div class="price">2266 ₽</div>
+                    <button>Добавить в корзину</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="img/oboi.jpg" alt="">
+                <div class="product-info">
+                    <div class="product-code">Код:435687</div>
+                    <div class="product-name">
+                        Декоративный интерьер
+                    </div>
+                    <div class="price">2266 ₽</div>
+                    <button>Добавить в корзину</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="img/oboi.jpg" alt="">
+                <div class="product-info">
+                    <div class="product-code">Код:435687</div>
+                    <div class="product-name">
+                        Настенная полка
+                    </div>
+                    <div class="price">2266 ₽</div>
+                    <button>Добавить в корзину</button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <div class="footer-col">
+
+        <div class="footer-logo">
+            СТРОИТЕЛЬНЫЙ ЭЛЕМЕНТ
+        </div>
+
+        <p>Спасибо, что выбираете нас!</p>
+
+    </div>
+
+    <div class="footer-col">
+
+        <h3>ВАЖНОЕ</h3>
+
+        <ul>
+                <li><a href="catalog.html">Каталог</li></a>
+                <li><a href="cardt.html">Корзина</a></li>
+                <li><a href="blog.html">Блог</a></li>
+        </ul>
+
+    </div>
+
+    <div class="footer-col">
+
+        <h3>ГДЕ МЫ НАХОДИМСЯ</h3>
+
+        <p>г. Казань, ул поперечная 23 "Б"</p>
+        <p>+7(900)-069-87-68</p>
+        <p>appleyxepl@mail.ru</p>
+
+    </div>
+
+</footer>
+<div class="modal-overlay" id="loginModal">
+
+    <div class="login-modal">
+
+        <span class="close-modal">&times;</span>
+
+        <h2>Вход</h2>
+
+       <form id="loginForm">
+
+    <input
+        type="text"
+        id="userLogin"
+        placeholder="Логин"
+        required
+    >
+
+    <input
+        type="password"
+        id="userPassword"
+        placeholder="Пароль"
+        required
+    >
+
+    <button type="submit">
+        Войти
+    </button>
+
+</form>
+    </div>
+</div>
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Добавить товар</title>
+
+<link rel="stylesheet" href="css/addProduct.css">
+</head>
+<body>
+
+<header class="admin-header">
+    <h1>Админ-панель</h1>
+</header>
+
+<div class="admin-container">
+
+    <h2>Добавление товара</h2>
+
+    <form id="productForm">
+
+        <div class="form-group">
+            <label>Название товара</label>
+            <input type="text" id="productName" required>
+        </div>
+
+        <div class="form-group">
+            <label>Цена</label>
+            <input type="number" id="productPrice" required>
+        </div>
+
+        <div class="form-group">
+            <label>Код товара</label>
+            <input type="text" id="productCode">
+        </div>
+
+        <div class="form-group">
+            <label>Категория</label>
+            <select id="productCategory">
+                <option>Обои</option>
+                <option>Двери</option>
+                <option>Инструменты</option>
+                <option>Ламинат</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Описание</label>
+            <textarea id="productDesc"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Ссылка на изображение</label>
+            <input type="text" id="productImage">
+        </div>
+
+        <button class="btn" type="submit">
+            Добавить товар
+        </button>
+
+    </form>
+
+    <div class="preview" id="preview" style="display:none">
+
+        <img id="previewImg" src="" alt="">
+
+        <h3 id="previewName"></h3>
+
+        <p id="previewPrice"></p>
+
+        <p id="previewCode"></p>
+
+        <p id="previewDesc"></p>
+
+    </div>
+
+</div>
+
+<script>
+
+const form = document.getElementById("productForm");
+
+form.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    const name =
+        document.getElementById("productName").value;
+
+    const price =
+        document.getElementById("productPrice").value;
+
+    const code =
+        document.getElementById("productCode").value;
+
+    const desc =
+        document.getElementById("productDesc").value;
+
+    const image =
+        document.getElementById("productImage").value;
+
+    document.getElementById("preview").style.display =
+        "block";
+
+    document.getElementById("previewImg").src =
+        image || "https://via.placeholder.com/200";
+
+    document.getElementById("previewName").textContent =
+        name;
+
+    document.getElementById("previewPrice").textContent =
+        "Цена: " + price + " ₽";
+
+    document.getElementById("previewCode").textContent =
+        "Код: " + code;
+
+    document.getElementById("previewDesc").textContent =
+        desc;
+
+    alert("Товар успешно добавлен!");
+});
+
+</script>
+
+</body>
+</html>

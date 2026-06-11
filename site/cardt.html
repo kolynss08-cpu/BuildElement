@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+<div class="modal-overlay" id="loginModal">
+
+    <div class="login-modal">
+
+        <span class="close-modal">&times;</span>
+
+        <h2>Вход</h2>
+
+      <form id="loginForm">
+
+    <input
+        type="text"
+        id="userLogin"
+        placeholder="Логин"
+        required
+    >
+
+    <input
+        type="password"
+        id="userPassword"
+        placeholder="Пароль"
+        required
+    >
+
+    <button type="submit">
+        Войти
+    </button>
+
+</form>
+
+        <a href="#" class="register-link">
+            Зарегистрироваться
+        </a>
+
+    </div>
+
+</div>
+<header>
+
+    <div class="top-bar">
+        <span>appleyep@mail.ru</span>
+
+        <div class="socials">
+            <a href="#">twitter</a>
+            <a href="#">facebook</a>
+        </div>
+    </div>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <img src="img/logo.png" alt="">
+            <a href="index.html">
+                СТРОИТЕЛЬНЫЙ ЭЛЕМЕНТ
+            </a>
+        </div>
+
+        <ul>
+            <li><a href="catalog.html">Каталог товаров</a></li>
+            <li><a href="about.html">О компании</a></li>
+            <li><a href="cart.html">Корзина</a></li>
+            <li><a href="blog.html">Блог</a></li>
+            <li><a href="#" id="loginBtn1">Вход</a></li>
+        </ul>
+
+    </nav>
+
+</header>
+
+<main class="cart-page">
+
+    <h1>Корзина</h1>
+
+    <section class="cart-empty">
+
+        <div class="cart-icon">
+            🛒
+        </div>
+
+        <h2>Ваша корзина пуста</h2>
+
+        <p>
+            Нажмите
+            <a href="catalog.html">здесь</a>,
+            чтобы продолжить покупки
+        </p>
+
+    </section>
+
+    <section class="offers">
+
+        <h2>Выгодные предложения</h2>
+
+        <div class="offers-grid">
+
+            <article class="product-card">
+
+                <img src="img/oboi.jpg" alt="">
+
+                <div class="product-info">
+
+                    <span class="code">
+                        Код: 435687
+                    </span>
+
+                    <h3>
+                        Обои под покраску виниловые
+                    </h3>
+
+                    <div class="price">
+                        2266 ₽
+                    </div>
+
+                    <button>
+                        Добавить в корзину
+                    </button>
+
+                </div>
+
+            </article>
+
+            <article class="product-card">
+
+                <img src="img/oboi.jpg" alt="">
+
+                <div class="product-info">
+
+                    <span class="code">
+                        Код: 435688
+                    </span>
+
+                    <h3>Стул</h3>
+
+                    <div class="price">
+                        2266 ₽
+                    </div>
+
+                    <button>
+                        Добавить в корзину
+                    </button>
+
+                </div>
+
+            </article>
+
+            <article class="product-card">
+
+                <img src="img/oboi.jpg" alt="">
+
+                <div class="product-info">
+
+                    <span class="code">
+                        Код: 435689
+                    </span>
+
+                    <h3>Шкаф</h3>
+
+                    <div class="price">
+                        2266 ₽
+                    </div>
+
+                    <button>
+                        Добавить в корзину
+                    </button>
+
+                </div>
+
+            </article>
+
+            <article class="product-card">
+
+                <img src="img/oboi.jpg" alt="">
+
+                <div class="product-info">
+
+                    <span class="code">
+                        Код: 435690
+                    </span>
+
+                    <h3>Стол</h3>
+
+                    <div class="price">
+                        2266 ₽
+                    </div>
+
+                    <button>
+                        Добавить в корзину
+                    </button>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <div class="footer-col">
+
+        <div class="footer-logo">
+            СТРОИТЕЛЬНЫЙ ЭЛЕМЕНТ
+        </div>
+
+        <p>Спасибо, что выбираете нас!</p>
+
+    </div>
+
+    <div class="footer-col">
+
+        <h3>ВАЖНОЕ</h3>
+
+        <ul>
+                <li><a href="catalog.html">Каталог</li></a>
+                <li><a href="cardt.html">Корзина</a></li>
+                <li><a href="blog.html">Блог</a></li>
+        </ul>
+
+    </div>
+
+    <div class="footer-col">
+
+        <h3>ГДЕ МЫ НАХОДИМСЯ</h3>
+
+        <p>г. Казань, ул. Поперечная 23 "Б"</p>
+        <p>+7 (900) 069-87-68</p>
+        <p>appleyep@mail.ru</p>
+
+    </div>
+
+</footer>
+<script src="js/script.js"></script>
+<script src="js/cart.js"></script>
+
+</body>
+</html>

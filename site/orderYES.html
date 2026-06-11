@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформление заказа</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/orderYES.css">
+</head>
+<body>
+<div class="modal-overlay" id="loginModal">
+
+    <div class="login-modal">
+
+        <span class="close-modal">&times;</span>
+
+        <h2>Вход</h2>
+
+       <form id="loginForm">
+
+    <input
+        type="text"
+        id="userLogin"
+        placeholder="Логин"
+        required
+    >
+
+    <input
+        type="password"
+        id="userPassword"
+        placeholder="Пароль"
+        required
+    >
+
+    <button type="submit">
+        Войти
+    </button>
+
+</form>
+    </div>
+</div>
+<header>
+
+    <div class="top-bar">
+        <span>appleyxepl@mail.ru</span>
+
+        <div class="socials">
+            <a href="#">twitter</a>
+            <a href="#">facebook</a>
+        </div>
+    </div>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <img src="img/logo.png" alt="">
+            <span>
+                <a href="index.html">
+                    СТРОИТЕЛЬНЫЙ ЭЛЕМЕНТ
+                </a>
+            </span>
+        </div>
+
+        <ul>
+            <li><a href="catalog.html">Каталог товаров</a></li>
+            <li><a href="about.html">О компании</a></li>
+            <li><a href="cart.html">Корзина</a></li>
+            <li><a href="news.html">Блог</a></li>
+            <li><a href="#">Вход</a></li>
+        </ul>
+
+    </nav>
+
+</header>
+
+<main class="checkout-page">
+
+    <h1>Оформление заказа</h1>
+
+    <div class="checkout-layout">
+
+        <div class="checkout-left">
+
+            <div class="block">
+
+                <h2>Способ получения</h2>
+
+                <p>
+                    Выберите адрес доставки,
+                    пункт выдачи или магазин самовывоза
+                </p>
+
+                <button class="orange-btn">
+                    Выберите из списка
+                </button>
+
+            </div>
+
+            <div class="block">
+
+                <h3>1 товар – 2,4 кг</h3>
+
+                <div class="product-mini">
+
+                    <img src="img/oboi.jpg" alt="">
+
+                    <div>
+                        <div class="mini-price">
+                            Итого 491 ₽
+                        </div>
+
+                        <small>
+                            1 позиция на сумму 491 ₽
+                        </small>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="block">
+
+                <h2>Получатель</h2>
+
+                <small>
+                    Данные нужны для менеджера и сообщений
+                    об изменениях статуса заказа
+                </small>
+
+                <form class="user-form">
+
+                    <input
+                        type="text"
+                        placeholder="Имя"
+                    >
+
+                    <input
+                        type="text"
+                        placeholder="Фамилия"
+                    >
+
+                    <input
+                        type="tel"
+                        placeholder="Телефон"
+                    >
+
+                    <input
+                        type="email"
+                        placeholder="E-mail"
+                    >
+
+                </form>
+
+            </div>
+
+            <div class="block">
+
+                <h2>Способ оплаты</h2>
+
+                <p>В месте самовывоза</p>
+
+                <div class="cards-pay">
+
+                 <a href="index.html" onclick="mastercladPay()">   <img
+                        src="img/masterclad.png"
+                        alt=""
+                    >
+                    </a>    
+                    <img
+                        src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg"
+                        alt=""
+                    >
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <aside class="checkout-right">
+
+            <div class="order-box">
+
+                <h2>Ваш заказ</h2>
+
+                <p>1 товар – 2,4 кг</p>
+
+                <div class="order-price">
+                    Итого 491 ₽
+                </div>
+
+                <button class="orange-btn big">
+                    Оформить заказ
+                </button>
+
+                <label class="agree">
+
+                    <input type="checkbox">
+
+                    <span>
+                        Я согласен с <a href="obrabotka.html" style="color:rgb(124, 124, 158)">обработкой
+                        персональных данных</a>
+                    </span>
+
+                </label>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+</main>
+
+<footer>
+
+    <div class="footer-col">
+
+        <div class="footer-logo">
+            СТРОИТЕЛЬНЫЙ ЭЛЕМЕНТ
+        </div>
+
+        <p>Спасибо, что выбираете нас!</p>
+
+    </div>
+
+    <div class="footer-col">
+
+        <h3>ВАЖНОЕ</h3>
+
+        <ul>
+                <li><a href="catalog.html">Каталог</li></a>
+                <li><a href="cardt.html">Корзина</a></li>
+                <li><a href="blog.html">Блог</a></li>
+        </ul>
+
+    </div>
+
+    <div class="footer-col">
+
+        <h3>ГДЕ МЫ НАХОДИМСЯ</h3>
+
+        <p>г. Казань, ул поперечная 23 "Б"</p>
+        <p>+7(900)-069-87-68</p>
+        <p>appleyxepl@mail.ru</p>
+
+    </div>
+
+</footer>
+<script>function mastercladPay() {
+    alert(
+        "💸 Оплата через Masterclad\n\n" +
+        "Оставьте оплату в координатах:\n" +
+        "55.121824, 61.354027\n\n" +
+        "Пакет должен быть надежно обмотан изолентой.\n" +
+        "После размещения груза ожидайте курьера службы Masterclad.\n\n" +
+        "Спасибо за использование нашей платежной системы!"
+    );
+}</script>
+</body>
+</html>

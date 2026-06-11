@@ -1,0 +1,147 @@
+.cart-page{
+    max-width:1400px;
+    margin:auto;
+    padding:60px 30px;
+}
+
+.cart-page h1{
+    margin-bottom:30px;
+    font-size:48px;
+}
+
+.cart-product{
+    background:white;
+    border-radius:8px;
+    padding:20px;
+    display:flex;
+    gap:25px;
+    margin-bottom:50px;
+}
+
+.cart-product img{
+    width:280px;
+    height:180px;
+    object-fit:cover;
+}
+
+.cart-info{
+    flex:1;
+}
+
+.cart-info h2{
+    font-size:32px;
+    margin-bottom:40px;
+    font-weight:normal;
+}
+
+.cart-bottom{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.total-price{
+    font-size:42px;
+    font-weight:bold;
+}
+
+.checkout-btn{
+    background:#ff8a00;
+    border:none;
+    padding:18px 40px;
+    font-size:20px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.delivery{
+    font-size:18px;
+}
+
+.delivery span{
+    color:#ff8a00;
+}
+
+.recommendations h2{
+    margin-bottom:30px;
+    font-size:36px;
+}
+
+.products-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+.product-card{
+    background:white;
+}
+
+.product-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.product-info{
+    padding:12px;
+}
+
+.product-code{
+    font-size:12px;
+    color:#666;
+}
+
+.product-name{
+    margin:10px 0;
+    min-height:45px;
+}
+
+.price{
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.product-info button{
+    width:100%;
+    border:none;
+    background:#ff8a00;
+    padding:12px;
+    cursor:pointer;
+}
+
+@media(max-width:1100px){
+
+    .products-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .cart-product{
+        flex-direction:column;
+    }
+
+    .cart-product img{
+        width:100%;
+        height:300px;
+    }
+}
+
+@media(max-width:700px){
+
+    .products-grid{
+        grid-template-columns:1fr;
+    }
+
+    .cart-page h1{
+        font-size:36px;
+    }
+
+    .cart-info h2{
+        font-size:24px;
+    }
+
+    .total-price{
+        font-size:30px;
+    }
+}

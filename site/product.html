@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка товара</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/product.css">
+</head>
+<body>
+<div class="modal-overlay" id="loginModal">
+
+    <div class="login-modal">
+
+        <span class="close-modal">&times;</span>
+
+        <h2>Вход</h2>
+
+       <form id="loginForm">
+
+    <input
+        type="text"
+        id="userLogin"
+        placeholder="Логин"
+        required
+    >
+
+    <input
+        type="password"
+        id="userPassword"
+        placeholder="Пароль"
+        required
+    >
+
+    <button type="submit">
+        Войти
+    </button>
+
+</form>
+    </div></div>
+<header>
+
+    <div class="top-bar">
+        <span>appleyepyl@mail.ru</span>
+
+        <div class="socials">
+            <a href="#">twitter</a>
+            <a href="#">facebook</a>
+        </div>
+    </div>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            
+            <img src="img/logo.png" alt="">
+            <a href="index.html">
+                СТРОИТЕЛЬНЫЙ ЭЛЕМЕНТ
+            </a>
+        </div>
+
+        <ul>
+            <li><a href="catalog.html">Каталог товаров</a></li>
+            <li><a href="about.html">О компании</a></li>
+            <li><a href="cart.html">Корзина</a></li>
+            <li><a href="blog.html">Блог</a></li>
+            <li><a href="#" id="loginBtn1">Вход</a></li>
+        </ul>
+
+    </nav>
+
+</header>
+
+<main class="product-page">
+
+    <div class="breadcrumbs">
+        Каталог товаров →
+        Интерьер →
+        Обои →
+        Elysium E521488
+    </div>
+
+    <section class="product">
+
+        <div class="product-gallery">
+
+            <div class="thumbs">
+
+                <img src="img/oboi.jpg" alt="">
+                <img src="img/oboi.jpg" alt="">
+                <img src="img/oboi.jpg" alt="">
+
+            </div>
+
+            <div class="main-image">
+
+                <img
+                    id="mainImage"
+                    src="img/oboi.jpg"
+                    alt=""
+                >
+
+            </div>
+
+        </div>
+
+        <div class="product-info">
+
+            <div class="price-box">
+
+                <span>ШТ</span>
+
+                <h2>2260 ₽</h2>
+
+            </div>
+
+            <button class="buy-btn">
+                Добавить в корзину
+            </button>
+
+            <div class="specs-short">
+
+                <ul>
+                    <li>Рапорт 64 см</li>
+                    <li>Моющиеся</li>
+                    <li>Ширина рулона 1.06 м</li>
+                    <li>Площадь рулона 10.6 м²</li>
+
+                </ul>
+
+            </div>
+
+            <div class="delivery">
+
+                Доставка сегодня от 200 ₽
+
+                <br>
+
+                Наличие в магазинах
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="characteristics">
+
+        <h3>Характеристики товара</h3>
+
+        <div class="char-grid">
+
+            <div>Бренд</div>
+            <div>Elysium</div>
+
+            <div>Антивандальные</div>
+            <div>Нет</div>
+
+            <div>Оттенок</div>
+            <div>Светлый</div>
+
+            <div>Материал основы</div>
+            <div>Флизелин</div>
+
+            <div>Ширина</div>
+            <div>1.06 м</div>
+
+            <div>Длина</div>
+            <div>10 м</div>
+
+            <div>Моющиеся</div>
+            <div>Да</div>
+
+        </div>
+
+    </section>
+
+    <section class="similar-products">
+
+        <h2>Похожие товары</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="img/oboi.jpg" alt="">
+                <p>1500 ₽</p>
+                <button><a href="joinToCart.html">Добавить в корзину</a></button>
+            </div>
+
+            <div class="card">
+                <img src="img/oboi.jpg" alt="">
+                <p>2200 ₽</p>
+                <button>Добавить в корзину</button>
+            </div>
+
+            <div class="card">
+                <img src="img/oboi.jpg" alt="">
+                <p>2900 ₽</p>
+                <button>Добавить в корзину</button>
+            </div>
+
+            <div class="card">
+                <img src="img/oboi.jpg" alt="">
+                <p>1800 ₽</p>
+                <button>Добавить в корзину</button>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <div class="footer-col">
+
+        <div class="footer-logo">
+            СТРОИТЕЛЬНЫЙ ЭЛЕМЕНТ
+        </div>
+
+        <p>Спасибо, что выбираете нас!</p>
+
+    </div>
+
+    <div class="footer-col">
+
+        <h3>ВАЖНОЕ</h3>
+
+        <ul>
+                <li><a href="catalog.html">Каталог</li></a>
+                <li><a href="cardt.html">Корзина</a></li>
+                <li><a href="blog.html">Блог</a></li>
+        </ul>
+
+    </div>
+
+    <div class="footer-col">
+
+        <h3>ГДЕ МЫ НАХОДИМСЯ</h3>
+
+        <p>г. Казань, ул. Ленина 23Б</p>
+        <p>+7 (900) 069-87-68</p>
+        <p>appleyepyl@mail.ru</p>
+
+    </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

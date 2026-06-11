@@ -1,0 +1,99 @@
+.orders-page{
+    display:flex;
+    min-height:700px;
+    background:#d9d9d9;
+}
+
+.orders-sidebar{
+    width:260px;
+    background:#333;
+    color:white;
+    padding:40px 20px;
+}
+
+.user-panel{
+    margin-bottom:50px;
+}
+
+.icons{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.username{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.account-menu{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.account-menu a{
+    color:white;
+    text-decoration:none;
+    font-size:34px;
+    font-weight:bold;
+}
+
+.account-menu a.active{
+    color:#fff;
+}
+
+.orders-content{
+    flex:1;
+    padding:50px;
+}
+
+.orders-list{
+    max-width:900px;
+    margin:auto;
+}
+
+.order-card{
+    background:white;
+    padding:25px;
+    margin-bottom:25px;
+}
+
+.order-card h3{
+    font-size:36px;
+    margin-bottom:10px;
+    font-weight:normal;
+}
+
+.order-card p{
+    margin-bottom:5px;
+    font-size:22px;
+}
+
+.order-card a{
+    color:#666;
+    font-size:20px;
+}
+
+@media(max-width:900px){
+
+    .orders-page{
+        flex-direction:column;
+    }
+
+    .orders-sidebar{
+        width:100%;
+    }
+
+    .account-menu a{
+        font-size:24px;
+    }
+
+    .order-card h3{
+        font-size:24px;
+    }
+
+    .order-card p{
+        font-size:16px;
+    }
+
+}
